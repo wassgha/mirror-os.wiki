@@ -1,8 +1,16 @@
-**Please be aware that MirrorOS is currently at the "proof of concept" stage. Almost all features are broken/in an early stage**
+# MirrorOS
+
+Thank you very much for supporting the MirrorOS project! **Please be aware that MirrorOS is currently at the "proof of concept" stage. Almost all features are broken/in an early stage**, for a more mature solution (non-interactive) please visit the MagicMirror project here : [https://github.com/MichMich/MagicMirror](https://github.com/MichMich/MagicMirror)
 
 # Hardware
 
-We recommend the following hardware to create an interactive Smart Mirror : 
+We recommend the following hardware to create an interactive Smart Mirror: 
+
+* Raspberry Pi Model 3
+* Computer Monitor or TV Screen (with HDMI input)
+* Capacitive Touch Frame (http://bit.ly/2nn4Lo7) or Leap Motion Controller (less accurate because of Mirror reflection)
+* Raspberry Pi Camera (for face recognition and later on gesture recognition)
+* Two-way Mirror Sheet (http://bit.ly/2mCYJ2J) ** A regular mirror WON'T work**.
 
 
 # Installing on Raspberry Pi
