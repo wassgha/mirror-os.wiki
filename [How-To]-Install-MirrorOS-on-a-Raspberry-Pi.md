@@ -22,5 +22,5 @@ Although MirrorOS currently supports all platforms (thanks to Node and Electron!
 ## Pre-requisites
 MirrorOS requires a few libraries and packages to be installed on your system : 
 1. Install Python 2.7 or Python 3 (comes pre-installed on Raspberry Pi devices)
-2. Install OpenCV 3 (follow this tutorial [http://www.pyimagesearch.com/2016/04/18/install-guide-raspberry-pi-3-raspbian-jessie-opencv-3/](http://www.pyimagesearch.com/2016/04/18/install-guide-raspberry-pi-3-raspbian-jessie-opencv-3/) ) preferably on a fresh Raspberry Pi OS.
-3. Install 
+1. Install OpenCV 3 (follow this tutorial [http://www.pyimagesearch.com/2016/04/18/install-guide-raspberry-pi-3-raspbian-jessie-opencv-3/](http://www.pyimagesearch.com/2016/04/18/install-guide-raspberry-pi-3-raspbian-jessie-opencv-3/) ) preferably on a fresh Raspberry Pi OS.
+1. Install 
