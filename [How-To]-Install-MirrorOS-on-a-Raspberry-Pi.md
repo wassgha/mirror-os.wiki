@@ -23,7 +23,7 @@ Although MirrorOS currently supports all platforms (thanks to Node and Electron!
 MirrorOS requires a few libraries and packages to be installed on your system : 
 
 1. Install OpenCV 3, Python and Pip (follow this tutorial [http://www.pyimagesearch.com/2016/04/18/install-guide-raspberry-pi-3-raspbian-jessie-opencv-3/](http://www.pyimagesearch.com/2016/04/18/install-guide-raspberry-pi-3-raspbian-jessie-opencv-3/) ) preferably on a fresh Raspberry Pi OS. The shell commands (taken from the tutorial) are as follows:
-```
+```shell
 sudo apt-get install build-essential cmake pkg-config 
 sudo apt-get install libjpeg-dev libtiff5-dev libjasper-dev libpng12-dev 
 sudo apt-get install libavcodec-dev libavformat-dev libswscale-dev libv4l-dev 
