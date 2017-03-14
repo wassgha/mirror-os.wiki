@@ -64,4 +64,14 @@ cd ~/.virtualenvs/cv/lib/python3.4/site-packages/
 ln -s /usr/local/lib/python3.4/site-packages/cv2.so cv2.so
 rm -rf opencv-3.1.0 opencv_contrib-3.1.0
 ```
-3. Install 
+2. Install NodeJS, following this tutorial (head directly to the "Install Node.js" section) [Install NodeJS](http://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/#install-node)
+
+3. Install Pillow `pip install pillow`
+
+4. Clone the repository `git clone https://github.com/wassgha/MirrorOS.git`
+
+5. Cd to the repository folder (`cd MirrorOS`) then install dependencies `npm install`
+
+6. Run the project `npm run`
+
+If you have any questions, please open an [Issue](https://github.com/wassgha/MirrorOS/issues)
