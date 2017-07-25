@@ -68,10 +68,14 @@ rm -rf opencv-3.1.0 opencv_contrib-3.1.0
 
 3. Install Pillow `pip install pillow`
 
+4. Install Yarn
+
+## MirrorOS Installation
+
 4. Clone the repository `git clone https://github.com/wassgha/MirrorOS.git`
 
-5. Cd to the repository folder (`cd MirrorOS`) then install dependencies `npm install`
+5. Cd to the repository folder (`cd MirrorOS`) then install dependencies `yarn install`
 
-6. Run the project `npm run`
+6. Run the project `npm start`
 
 If you have any questions, please open an [Issue](https://github.com/wassgha/MirrorOS/issues)
