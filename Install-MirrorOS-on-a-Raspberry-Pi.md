@@ -74,7 +74,7 @@ rm -rf opencv-3.1.0 opencv_contrib-3.1.0
 
 4. Clone the repository `git clone https://github.com/wassgha/MirrorOS.git`
 
-5. Cd to the repository folder (`cd MirrorOS`) then install dependencies `yarn install`
+5. Cd to the repository folder (`cd MirrorOS`) then install dependencies `npm install`
 
 6. Run the project `npm start`
 
